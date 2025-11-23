@@ -1,0 +1,5 @@
+{
+  "name": "TravelGuide AI",
+  "description": "智能旅遊助手，輸入地點即可獲得交通路線與遊玩注意事項，結合 Google 搜尋提供最新資訊。",
+  "requestFramePermissions": []
+}
